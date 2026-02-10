@@ -1,0 +1,501 @@
+product_id,product_name,category,subcategory,cost_price
+PROD1001,Sports Jersey Standard,Sports,Apparel,33.61
+PROD1002,Shorts,Clothing,Men,50.93
+PROD1003,Sleeping Bag Advanced,Sports,Outdoor,127.43
+PROD1004,Tennis Racket,Sports,Equipment,67.16
+PROD1005,Comforter,Home,Bedding,103.79
+PROD1006,Socks Plus,Clothing,Accessories,57.85
+PROD1007,Rug,Home,Decor,65.12
+PROD1008,Gym Shorts,Sports,Apparel,36.58
+PROD1009,T-Shirt,Clothing,Men,61.05
+PROD1010,Coffee Table,Home,Furniture,137.22
+PROD1011,Compression Shirt Advanced,Sports,Apparel,75.08
+PROD1012,Mattress Topper Pro,Home,Bedding,129.02
+PROD1013,Mouse,Electronics,Accessories,47.95
+PROD1014,Chair,Home,Furniture,789.9
+PROD1015,Tank Top,Clothing,Women,120.79
+PROD1016,Treadmill,Sports,Fitness,392.37
+PROD1017,Water Bottle Pro,Sports,Outdoor,215.97
+PROD1018,Backpack,Sports,Outdoor,150.59
+PROD1019,Comforter Plus,Home,Bedding,143.5
+PROD1020,Speaker,Electronics,Audio,188.0
+PROD1021,Jeans,Clothing,Men,83.9
+PROD1022,GYM  ShORTS,Sports,Apparel,79.55
+PROD1023,History Book,Books,Non-Fiction,17.79
+PROD1024,backPACK,Sports,Outdoor,69.96
+PROD1025,Scarf,Clothing,Accessories,41.41
+PROD1026,USB Cable Standard,Electronics,Accessories,34.37
+PROD1027,Slippers,Clothing,Footwear,53.82
+PROD1028,exTeRnal hDD,Electronics,Storage,54.46
+PROD1029,SSD Drive,Electronics,Storage,185.79
+PROD1030,Activity Book,Books,Children,17.44
+PROD1031,CPU Processor,Electronics,Components,335.26
+PROD1032,Study Guide,Books,Educational,33.69
+PROD1033,Comic Book Basic,Books,Comics,26.01
+PROD1034,Cardigan,Clothing,Women,57.01
+PROD1035,Soundbar  ,Electronics,Audio,192.33
+PROD1036,Bed Sheet Set Standard,Home,Bedding,22.34
+PROD1037,Comic Book Basic,Books,Comics,20.1
+PROD1038,Mini  PC,Electronics,Computers,1144.9
+PROD1039,Comforter,Home,Bedding,103.43
+PROD1040,SuNGLasSes,Clothing,Accessories,11.3
+PROD1041,Comforter,Home,Bedding,95.01
+PROD1042,SSD Drive Premium,Electronics,Storage,168.5
+PROD1043,Coloring Book,Books,Children,18.8
+PROD1044,Study Guide,Books,Educational,97.51
+PROD1045,Dress,Clothing,Women,146.31
+PROD1046,wiFI  ExTendER,Electronics,Networking,190.22
+PROD1047,Mattress Topper,Home,Bedding,21.49
+PROD1048,Dumbbell  Set,Sports,Fitness,326.77
+PROD1049,Ethernet Cable,Electronics,Networking,40.08
+PROD1050,socceR  BalL,Sports,Equipment,95.13
+PROD1051,sHoWER  cuRTAIN,Home,Bathroom,33.15
+PROD1052,Sunglasses Deluxe,Clothing,Accessories,43.86
+PROD1053,Resistance Bands,Sports,Fitness,179.61
+PROD1054,Sleeping Bag,Sports,Outdoor,51.86
+PROD1055,Yoga Mat,Sports,Equipment,22.84
+PROD1056,Manga Plus,Books,Comics,16.55
+PROD1057,Coloring Book,Books,Children,19.58
+PROD1058,Motherboard,Electronics,Components,860.76
+PROD1059,Comforter Pro,Home,Bedding,57.93
+PROD1060,Mouse,Electronics,Accessories,44.77
+PROD1061,Blender,Home,Kitchen,47.22
+PROD1062,Compression Shirt,Sports,Apparel,25.55
+PROD1063,Reference Book,Books,Educational,109.51
+PROD1064,Tie,Clothing,Accessories,55.9
+PROD1065,Scarf,Clothing,Accessories,35.52
+PROD1066,Modem,Electronics,Networking,27.05
+PROD1067,Picture Book,Books,Children,17.57
+PROD1068,T-Shirt,Clothing,Men,75.41
+PROD1069,Air Fryer,Home,Kitchen,83.11
+PROD1070,Dress Shirt,Clothing,Men,64.46
+PROD1071,Chapter Book,Books,Children,17.1
+PROD1072,Keyboard Basic,Electronics,Accessories,72.04
+PROD1073,Tablet,Electronics,Computers,649.13
+PROD1074,Desktop PC,Electronics,Computers,1459.86
+PROD1075,Camping Tent,Sports,Outdoor,92.42
+PROD1076,Cookbook,Books,Non-Fiction,31.92
+PROD1077,Tank Top Advanced,Clothing,Women,119.55
+PROD1078,Yoga  Mat,Sports,Equipment,146.89
+PROD1079,Shower Curtain,Home,Bathroom,32.59
+PROD1080,Microwave,Home,Kitchen,191.07
+PROD1081,Coffee Maker Plus,Home,Kitchen,254.35
+PROD1082,KIds JeaNs,Clothing,Kids,46.63
+PROD1083,Compression Shirt Standard,Sports,Apparel,18.3
+PROD1084,Slippers Standard,Clothing,Footwear,105.46
+PROD1085,Speaker Pro,Electronics,Audio,70.71
+PROD1086,Activity  Book,Books,Children,8.76
+PROD1087,Golf Clubs,Sports,Equipment,46.78
+PROD1088,Basketball,Sports,Equipment,32.95
+PROD1089,Power Bank Deluxe,Electronics,Accessories,61.9
+PROD1090,Backpack,Sports,Outdoor,238.66
+PROD1091,Skirt,Clothing,Women,100.7
+PROD1092,Chapter Book,Books,Children,18.62
+PROD1093,snEaKeRs,Clothing,Footwear,76.74
+PROD1094,Workbook,Books,Educational,112.43
+PROD1095,Tablet Plus,Electronics,Computers,1154.07
+PROD1096,Picture Book,Books,Children,11.48
+PROD1097,Ethernet Cable Plus,Electronics,Networking,102.44
+PROD1098,Sandals,Clothing,Footwear,109.11
+PROD1099,Tank Top Advanced,Clothing,Women,86.46
+PROD1100,Workbook,Books,Educational,131.2
+PROD1101,Travel Guide,Books,Non-Fiction,15.27
+PROD1102,Workbook,Books,Educational,104.92
+PROD1103,Dining Table,Home,Furniture,716.17
+PROD1104,Comic Collection,Books,Comics,20.23
+PROD1105,USB Cable Basic,Electronics,Accessories,17.8
+PROD1106,NAS  Device,Electronics,Storage,188.48
+PROD1107,Kids Jeans,Clothing,Kids,58.65
+PROD1108,Coffee Table,Home,Furniture,180.88
+PROD1109,Towel Set,Home,Bathroom,63.64
+PROD1110,Power Supply Premium,Electronics,Components,918.46
+PROD1111,Kids Jacket Advanced,Clothing,Kids,67.37
+PROD1112,Feature Phone,Electronics,Mobile Devices,654.49
+PROD1113,RAM Module Basic,Electronics,Components,307.07
+PROD1114,Leggings Advanced,Clothing,Women,113.7
+PROD1115,Treadmill Plus,Sports,Fitness,270.32
+PROD1116,Comic Book,Books,Comics,28.32
+PROD1117,Golf Clubs Basic,Sports,Equipment,96.24
+PROD1118,Sneakers,Clothing,Footwear,65.14
+PROD1119,Curtains,Home,Decor,71.97
+PROD1120,Toaster,Home,Kitchen,231.56
+PROD1121,Coffee Maker,Home,Kitchen,137.78
+PROD1122,Sandals Deluxe,Clothing,Footwear,62.17
+PROD1123,Suit,Clothing,Men,20.26
+PROD1124,Belt,Clothing,Accessories,29.11
+PROD1125,Kids T-Shirt,Clothing,Kids,12.81
+PROD1126,Curtains,Home,Decor,23.6
+PROD1127,Kids Jeans Premium,Clothing,Kids,16.64
+PROD1128,TENnis  RAckeT  AdvANCEd,Sports,Equipment,49.22
+PROD1129,Bath Mat,Home,Bathroom,27.13
+PROD1130,Speaker,Electronics,Audio,194.48
+PROD1131,Water Bottle,Sports,Outdoor,93.17
+PROD1132,Desktop PC Advanced,Electronics,Computers,964.82
+PROD1133,Pillow Advanced,Home,Bedding,122.81
+PROD1134,Romance Novel,Books,Fiction,20.72
+PROD1135,RoMaNce NovEL,Books,Fiction,15.94
+PROD1136,Bath Mat,Home,Bathroom,37.97
+PROD1137,RAM Module,Electronics,Components,1144.92
+PROD1138,Romance Novel,Books,Fiction,17.62
+PROD1139,Dress,Clothing,Women,100.99
+PROD1140,Blouse,Clothing,Women,142.12
+PROD1141,Golf Clubs,Sports,Equipment,102.5
+PROD1142,Coffee Maker Plus,Home,Kitchen,148.21
+PROD1143,SSD Drive Plus,Electronics,Storage,192.91
+PROD1144,Romance Novel Deluxe,Books,Fiction,10.88
+PROD1145,Soap Dispenser,Home,Bathroom,70.08
+PROD1146,gLOVEs,Clothing,Accessories,52.23
+PROD1147,Fitness Tracker,Electronics,Mobile Devices,645.8
+PROD1148,Earbuds,Electronics,Audio,283.99
+PROD1149,Compression Shirt Basic,Sports,Apparel,43.0
+PROD1150,waLL  ART,Home,Decor,82.82
+PROD1151,Leggings,Clothing,Women,36.87
+PROD1152,Manga,Books,Comics,12.42
+PROD1153,Microphone Deluxe,Electronics,Audio,78.96
+PROD1154,Motherboard,Electronics,Components,1100.04
+PROD1155,Romance Novel,Books,Fiction,16.88
+PROD1156,Gaming Laptop,Electronics,Computers,654.44
+PROD1157,External HDD Premium,Electronics,Storage,101.8
+PROD1158,Cardigan,Clothing,Women,115.84
+PROD1159,Shower Curtain,Home,Bathroom,19.25
+PROD1160,Wall Art,Home,Decor,85.39
+PROD1161,Desktop PC,Electronics,Computers,443.76
+PROD1162,Coffee Table,Home,Furniture,225.93
+PROD1163,Study Guide,Books,Educational,98.99
+PROD1164,Kids Shorts,Clothing,Kids,76.74
+PROD1165,Manga Advanced,Books,Comics,16.56
+PROD1166,Suit,Clothing,Men,97.44
+PROD1167,Keyboard Pro,Electronics,Accessories,30.36
+PROD1168,Smartphone,Electronics,Mobile Devices,405.26
+PROD1169,Vase,Home,Decor,107.3
+PROD1170,Compression Shirt Basic,Sports,Apparel,21.3
+PROD1171,SSD Drive,Electronics,Storage,212.56
+PROD1172,Tablet Pro,Electronics,Computers,570.35
+PROD1173,Kids Dress Premium,Clothing,Kids,15.21
+PROD1174,Slippers  ,Clothing,Footwear,42.03
+PROD1175,Dumbbell Set,Sports,Fitness,331.16
+PROD1176,bElT,Clothing,Accessories,19.33
+PROD1177,Compression Shirt,Sports,Apparel,22.09
+PROD1178,Jeans,Clothing,Men,110.62
+PROD1179,Activity Book,Books,Children,11.46
+PROD1180,BooKsHELF,Home,Furniture,239.54
+PROD1181,Golf Clubs,Sports,Equipment,95.98
+PROD1182,Feature Phone,Electronics,Mobile Devices,778.4
+PROD1183,CPU Processor Plus,Electronics,Components,777.85
+PROD1184,TReaDMILl,Sports,Fitness,159.22
+PROD1185,Romance Novel Premium,Books,Fiction,8.78
+PROD1186,Cookbook,Books,Non-Fiction,13.79
+PROD1187,Earbuds Advanced,Electronics,Audio,326.24
+PROD1188,Comforter,Home,Bedding,79.47
+PROD1189,Manga,Books,Comics,11.04
+PROD1190,Yoga Mat,Sports,Equipment,116.92
+PROD1191,Microphone Advanced,Electronics,Audio,164.61
+PROD1192,Router,Electronics,Networking,141.17
+PROD1193,Picture Frame,Home,Decor,60.26
+PROD1194,Gloves,Clothing,Accessories,21.73
+PROD1195,Compression Shirt,Sports,Apparel,65.3
+PROD1196,Rug  Advanced,Home,Decor,108.82
+PROD1197,Mattress Topper,Home,Bedding,122.25
+PROD1198,ThRIllER,Books,Fiction,8.16
+PROD1199,Chromebook  Pro,Electronics,Computers,1263.7
+PROD1200,Food Processor,Home,Kitchen,150.34
+PROD1201,Sleeping Bag,Sports,Outdoor,270.97
+PROD1202,Kids Jeans,Clothing,Kids,33.95
+PROD1203,Chair Advanced,Home,Furniture,517.86
+PROD1204,Mini PC Deluxe,Electronics,Computers,454.52
+PROD1205,Coloring Book,Books,Children,10.51
+PROD1206,Memory Card,Electronics,Storage,181.7
+PROD1207,Thriller,Books,Fiction,12.26
+PROD1208,CPU Processor,Electronics,Components,181.1
+PROD1209,Reference Book,Books,Educational,130.86
+PROD1210,Coloring Book,Books,Children,9.02
+PROD1211,sHowER  CUrtAin  Standard,Home,Bathroom,21.87
+PROD1212,Trash Can,Home,Bathroom,75.2
+PROD1213,Smartphone Standard,Electronics,Mobile Devices,174.89
+PROD1214,WATEr botTlE,Sports,Outdoor,226.55
+PROD1215,Mirror,Home,Decor,112.59
+PROD1216,Sandals,Clothing,Footwear,88.69
+PROD1217,Soccer Ball,Sports,Equipment,137.49
+PROD1218,Dress,Clothing,Women,36.51
+PROD1219,Lamp Advanced,Home,Decor,71.25
+PROD1220,Sleeping Bag Deluxe,Sports,Outdoor,75.83
+PROD1221,Camping Tent Standard,Sports,Outdoor,240.59
+PROD1222,Laptop,Electronics,Computers,508.27
+PROD1223,Dress Shirt,Clothing,Men,22.4
+PROD1224,Picture Book Deluxe,Books,Children,10.35
+PROD1225,Jump Rope,Sports,Fitness,74.77
+PROD1226,Comic Collection,Books,Comics,24.13
+PROD1227,Modem Advanced,Electronics,Networking,122.0
+PROD1228,Fitness Tracker,Electronics,Mobile Devices,707.49
+PROD1229,Curtains,Home,Decor,78.26
+PROD1230,Sandals,Clothing,Footwear,52.27
+PROD1231,Food Processor,Home,Kitchen,59.68
+PROD1232,Coloring Book,Books,Children,11.15
+PROD1233,Textbook Advanced,Books,Educational,98.83
+PROD1234,Picture Frame,Home,Decor,79.65
+PROD1235,Blender,Home,Kitchen,193.55
+PROD1236,Picture Frame,Home,Decor,76.86
+PROD1237,Backpack Advanced,Sports,Outdoor,281.28
+PROD1238,Tennis Racket Plus,Sports,Equipment,159.87
+PROD1239,Reference Book,Books,Educational,84.96
+PROD1240,Exercise Ball Deluxe,Sports,Fitness,329.63
+PROD1241,Socks,Clothing,Accessories,17.85
+PROD1242,Kids Dress,Clothing,Kids,16.63
+PROD1243,Bookshelf,Home,Furniture,383.68
+PROD1244,Bed Sheet Set Premium,Home,Bedding,100.45
+PROD1245,Chair,Home,Furniture,162.8
+PROD1246,Self-Help Book,Books,Non-Fiction,28.15
+PROD1247,SpeAKer,Electronics,Audio,179.71
+PROD1248,Basketball,Sports,Equipment,65.64
+PROD1249,Jump Rope,Sports,Fitness,218.84
+PROD1250,USB Cable,Electronics,Accessories,25.61
+PROD1251,Sports Jersey,Sports,Apparel,22.06
+PROD1252,Biography,Books,Non-Fiction,25.42
+PROD1253,Bath Mat,Home,Bathroom,32.07
+PROD1254,Towel Set,Home,Bathroom,65.57
+PROD1255,Tank  Top,Clothing,Women,43.88
+PROD1256,ComiC bOOk,Books,Comics,24.26
+PROD1257,Memory Card,Electronics,Storage,168.49
+PROD1258,Motherboard,Electronics,Components,1157.65
+PROD1259,Microphone,Electronics,Audio,330.26
+PROD1260,Hat,Clothing,Accessories,55.52
+PROD1261,Sports Bra,Sports,Apparel,45.89
+PROD1262,Sports Jersey,Sports,Apparel,71.83
+PROD1263,Blanket Deluxe,Home,Bedding,50.43
+PROD1264,Dumbbell Set Standard,Sports,Fitness,85.9
+PROD1265,Comic Collection,Books,Comics,14.87
+PROD1266,Fitness Tracker,Electronics,Mobile Devices,466.39
+PROD1267,Sleeping Bag,Sports,Outdoor,199.81
+PROD1268,Curtains Premium,Home,Decor,57.45
+PROD1269,Trash Can,Home,Bathroom,45.52
+PROD1270,RAM Module,Electronics,Components,547.62
+PROD1271,Shower Curtain,Home,Bathroom,64.89
+PROD1272,Speaker,Electronics,Audio,275.79
+PROD1273,Gaming Laptop,Electronics,Computers,572.97
+PROD1274,Dining Table,Home,Furniture,311.98
+PROD1275,Vase Advanced,Home,Decor,73.06
+PROD1276,Yoga Mat Deluxe,Sports,Equipment,195.49
+PROD1277,Self-Help Book,Books,Non-Fiction,28.08
+PROD1278,Wall Art,Home,Decor,104.82
+PROD1279,Vase,Home,Decor,17.61
+PROD1280,Running Tights Pro,Sports,Apparel,15.61
+PROD1281,Pillow,Home,Bedding,34.75
+PROD1282,Dumbbell Set,Sports,Fitness,191.82
+PROD1283,Bookshelf Plus,Home,Furniture,172.77
+PROD1284,Yoga Mat,Sports,Equipment,82.79
+PROD1285,Shorts Pro,Clothing,Men,110.71
+PROD1286,Manga,Books,Comics,28.43
+PROD1287,Air Fryer,Home,Kitchen,240.86
+PROD1288,Sneakers Basic,Clothing,Footwear,138.81
+PROD1289,T-Shirt Basic,Clothing,Men,35.31
+PROD1290,sWEatER,Clothing,Men,85.95
+PROD1291,Kids Jacket Basic,Clothing,Kids,27.32
+PROD1292,Hiking Boots,Sports,Outdoor,88.18
+PROD1293,External HDD Plus,Electronics,Storage,158.64
+PROD1294,Feature Phone,Electronics,Mobile Devices,388.19
+PROD1295,Curtains Basic,Home,Decor,99.76
+PROD1296,Dumbbell Set Pro,Sports,Fitness,224.04
+PROD1297,Bookshelf,Home,Furniture,170.22
+PROD1298,Kids Shorts,Clothing,Kids,45.93
+PROD1299,Kids T-Shirt,Clothing,Kids,70.01
+PROD1300,Running Shoes Pro,Clothing,Footwear,93.56
+PROD1301,Chair,Home,Furniture,363.57
+PROD1302,Cookbook Pro,Books,Non-Fiction,17.98
+PROD1303,Graphic Novel,Books,Comics,16.73
+PROD1304,Power Bank Premium,Electronics,Accessories,72.4
+PROD1305,Study Guide,Books,Educational,149.5
+PROD1306,Belt,Clothing,Accessories,49.52
+PROD1307,Charger,Electronics,Accessories,137.62
+PROD1308,USB Cable Standard,Electronics,Accessories,54.49
+PROD1309,Sunglasses,Clothing,Accessories,32.5
+PROD1310,Activity Book,Books,Children,13.13
+PROD1311,Treadmill Premium,Sports,Fitness,47.41
+PROD1312,ROUter,Electronics,Networking,70.99
+PROD1313,Cardigan Basic,Clothing,Women,27.78
+PROD1314,Blender Deluxe,Home,Kitchen,258.52
+PROD1315,Shorts Pro,Clothing,Men,25.1
+PROD1316,Network Switch,Electronics,Networking,47.21
+PROD1317,Comic Collection,Books,Comics,19.43
+PROD1318,Mattress Topper,Home,Bedding,90.97
+PROD1319,Kids Dress Premium,Clothing,Kids,68.51
+PROD1320,History Book Premium,Books,Non-Fiction,20.14
+PROD1321,Sandals,Clothing,Footwear,78.67
+PROD1322,Jacket Premium,Clothing,Men,37.24
+PROD1323,Toaster  ,Home,Kitchen,91.54
+PROD1324,Motherboard Basic,Electronics,Components,111.54
+PROD1325,Cardigan Advanced,Clothing,Women,33.39
+PROD1326,Textbook,Books,Educational,137.03
+PROD1327,Wall Art Plus,Home,Decor,118.62
+PROD1328,Coloring Book,Books,Children,11.76
+PROD1329,Running Shoes,Clothing,Footwear,52.21
+PROD1330,Mystery Novel Deluxe,Books,Fiction,11.25
+PROD1331,Microwave,Home,Kitchen,132.81
+PROD1332,Soccer Ball,Sports,Equipment,105.79
+PROD1333,Kids Shorts,Clothing,Kids,51.06
+PROD1334,Romance Novel,Books,Fiction,22.24
+PROD1335,modeM,Electronics,Networking,139.77
+PROD1336,Dress Shoes Premium,Clothing,Footwear,32.0
+PROD1337,Laptop,Electronics,Computers,818.41
+PROD1338,Jeans,Clothing,Men,61.73
+PROD1339,Science Fiction Book,Books,Fiction,9.77
+PROD1340,Soccer Ball,Sports,Equipment,159.5
+PROD1341,Sweater Basic,Clothing,Men,16.39
+PROD1342,Tie,Clothing,Accessories,32.53
+PROD1343,Kids T-Shirt Pro,Clothing,Kids,38.26
+PROD1344,ColoRINg  BoOk,Books,Children,12.13
+PROD1345,Trash Can Pro,Home,Bathroom,70.69
+PROD1346,Workbook,Books,Educational,91.26
+PROD1347,Soap Dispenser,Home,Bathroom,47.15
+PROD1348,Air Fryer,Home,Kitchen,218.13
+PROD1349,Fitness Tracker,Electronics,Mobile Devices,693.31
+PROD1350,Jump Rope Standard,Sports,Fitness,263.03
+PROD1351,Soccer Ball Plus,Sports,Equipment,43.49
+PROD1352,Kids Jacket,Clothing,Kids,16.53
+PROD1353,Desk,Home,Furniture,764.74
+PROD1354,Coffee Maker,Home,Kitchen,257.45
+PROD1355,kIDS  shorTS,Clothing,Kids,78.24
+PROD1356,Bed Frame,Home,Furniture,147.04
+PROD1357,Motherboard,Electronics,Components,716.85
+PROD1358,Shower  Curtain  Deluxe,Home,Bathroom,52.52
+PROD1359,Picture Frame,Home,Decor,64.19
+PROD1360,Cardigan,Clothing,Women,59.57
+PROD1361,Manga,Books,Comics,17.93
+PROD1362,Sunglasses Premium,Clothing,Accessories,19.83
+PROD1363,Lamp,Home,Decor,97.57
+PROD1364,Shower Curtain,Home,Bathroom,60.49
+PROD1365,Dumbbell Set,Sports,Fitness,268.06
+PROD1366,Socks,Clothing,Accessories,15.06
+PROD1367,Running Shoes,Clothing,Footwear,156.4
+PROD1368,Picture Book Plus,Books,Children,10.39
+PROD1369,Pillow Deluxe,Home,Bedding,32.82
+PROD1370,Hiking Boots,Sports,Outdoor,203.44
+PROD1371,Yoga  Mat,Sports,Equipment,74.85
+PROD1372,Desktop PC,Electronics,Computers,1428.75
+PROD1373,Modem Plus,Electronics,Networking,159.85
+PROD1374,Graphics Card,Electronics,Components,292.41
+PROD1375,Kids T-Shirt Standard,Clothing,Kids,50.99
+PROD1376,Jeans,Clothing,Men,68.8
+PROD1377,Sweater,Clothing,Men,64.19
+PROD1378,Curtains Deluxe,Home,Decor,28.33
+PROD1379,Charger,Electronics,Accessories,136.94
+PROD1380,Kids Jacket,Clothing,Kids,20.09
+PROD1381,GYm sHORtS,Sports,Apparel,50.89
+PROD1382,PiLLOw  DEluXE,Home,Bedding,46.6
+PROD1383,Memory Card,Electronics,Storage,122.72
+PROD1384,Picture  Frame,Home,Decor,16.75
+PROD1385,Textbook,Books,Educational,77.45
+PROD1386,Sleeping Bag,Sports,Outdoor,142.01
+PROD1387,Self-Help Book,Books,Non-Fiction,10.57
+PROD1388,Golf Clubs,Sports,Equipment,68.53
+PROD1389,Keyboard,Electronics,Accessories,137.37
+PROD1390,Camping Tent Standard,Sports,Outdoor,239.65
+PROD1391,sLEEPINg  BAG  PLUs,Sports,Outdoor,178.48
+PROD1392,Fantasy Novel,Books,Fiction,10.85
+PROD1393,Activity Book Standard,Books,Children,12.84
+PROD1394,Belt,Clothing,Accessories,44.3
+PROD1395,Kids T-Shirt,Clothing,Kids,75.03
+PROD1396,Cookbook Premium,Books,Non-Fiction,17.74
+PROD1397,Blanket,Home,Bedding,67.73
+PROD1398,Travel Guide,Books,Non-Fiction,17.02
+PROD1399,Bath  Mat,Home,Bathroom,63.82
+PROD1400,Travel Guide,Books,Non-Fiction,18.32
+PROD1401,Comic Book,Books,Comics,21.21
+PROD1402,Smartphone Deluxe,Electronics,Mobile Devices,188.24
+PROD1403,Router Premium,Electronics,Networking,108.97
+PROD1404,Bed Sheet Set Advanced,Home,Bedding,70.91
+PROD1405,Graphic Novel,Books,Comics,21.93
+PROD1406,USB Flash Drive,Electronics,Storage,190.79
+PROD1407,Chair,Home,Furniture,101.84
+PROD1408,CPU Processor,Electronics,Components,949.19
+PROD1409,Speaker,Electronics,Audio,74.29
+PROD1410,Blouse,Clothing,Women,64.9
+PROD1411,Activity Book,Books,Children,17.65
+PROD1412,Modem,Electronics,Networking,248.82
+PROD1413,Graphic Novel,Books,Comics,10.24
+PROD1414,Cardigan,Clothing,Women,127.56
+PROD1415,T-Shirt Premium,Clothing,Men,109.06
+PROD1416,Network Switch,Electronics,Networking,151.74
+PROD1417,Sports Bra Premium,Sports,Apparel,37.1
+PROD1418,Coffee Maker Deluxe,Home,Kitchen,97.27
+PROD1419,BLenDer sTANDaRD,Home,Kitchen,125.12
+PROD1420,RAM Module,Electronics,Components,570.4
+PROD1421,Hiking Boots,Sports,Outdoor,126.1
+PROD1422,Chair,Home,Furniture,320.13
+PROD1423,Hiking Boots,Sports,Outdoor,182.9
+PROD1424,T-Shirt,Clothing,Men,117.23
+PROD1425,Golf Clubs,Sports,Equipment,51.81
+PROD1426,rEFEREnCe  BOoK,Books,Educational,140.24
+PROD1427,Sofa,Home,Furniture,107.13
+PROD1428,Cookbook,Books,Non-Fiction,22.84
+PROD1429,Gym Shorts Deluxe,Sports,Apparel,69.04
+PROD1430,Toaster,Home,Kitchen,280.45
+PROD1431,T-Shirt,Clothing,Men,105.08
+PROD1432,Bed Frame,Home,Furniture,154.74
+PROD1433,Picture Frame Deluxe,Home,Decor,85.94
+PROD1434,Self-Help Book Pro,Books,Non-Fiction,14.11
+PROD1435,Ethernet  Cable,Electronics,Networking,96.49
+PROD1436,Dining Table,Home,Furniture,791.46
+PROD1437,Memory Card,Electronics,Storage,88.72
+PROD1438,Coffee Table Pro,Home,Furniture,217.27
+PROD1439,Treadmill,Sports,Fitness,175.23
+PROD1440,Charger Plus,Electronics,Accessories,123.15
+PROD1441,Mattress Topper Advanced,Home,Bedding,37.31
+PROD1442,Leggings Advanced,Clothing,Women,55.49
+PROD1443,Hat,Clothing,Accessories,21.05
+PROD1444,Coffee Maker,Home,Kitchen,194.41
+PROD1445,Towel Set,Home,Bathroom,64.87
+PROD1446,Charger,Electronics,Accessories,105.96
+PROD1447,Wall Art,Home,Decor,27.63
+PROD1448,Kids Jeans,Clothing,Kids,13.62
+PROD1449,Smartphone  ,Electronics,Mobile Devices,173.09
+PROD1450,Comic Collection,Books,Comics,8.82
+PROD1451,Coloring Book,Books,Children,8.86
+PROD1452,Cardigan,Clothing,Women,79.12
+PROD1453,USB Cable,Electronics,Accessories,93.21
+PROD1454,Workbook Basic,Books,Educational,26.06
+PROD1455,Curtains Deluxe,Home,Decor,104.13
+PROD1456,Comforter,Home,Bedding,60.75
+PROD1457,Basketball,Sports,Equipment,65.25
+PROD1458,Mattress Topper,Home,Bedding,75.54
+PROD1459,Earbuds,Electronics,Audio,179.33
+PROD1460,Dress  Shirt,Clothing,Men,87.09
+PROD1461,Wall Art Basic,Home,Decor,108.63
+PROD1462,Belt,Clothing,Accessories,28.02
+PROD1463,Modem  ,Electronics,Networking,100.14
+PROD1464,Dress,Clothing,Women,85.48
+PROD1465,Tablet Plus,Electronics,Computers,708.57
+PROD1466,Comic Collection,Books,Comics,19.1
+PROD1467,Smartphone Basic,Electronics,Mobile Devices,489.74
+PROD1468,NAS Device,Electronics,Storage,184.48
+PROD1469,Reference Book,Books,Educational,116.07
+PROD1470,Chapter Book,Books,Children,8.38
+PROD1471,Tennis Racket,Sports,Equipment,145.8
+PROD1472,Motherboard Standard,Electronics,Components,491.22
+PROD1473,Jump Rope,Sports,Fitness,195.24
+PROD1474,Kids Jeans,Clothing,Kids,40.61
+PROD1475,Toaster,Home,Kitchen,64.37
+PROD1476,Mirror,Home,Decor,72.78
+PROD1477,Smartwatch,Electronics,Mobile Devices,174.62
+PROD1478,Sweater,Clothing,Men,37.87
+PROD1479,Workbook,Books,Educational,149.99
+PROD1480,Pillow,Home,Bedding,23.99
+PROD1481,Sweater,Clothing,Men,60.98
+PROD1482,Comic Book,Books,Comics,13.69
+PROD1483,Picture Book,Books,Children,16.65
+PROD1484,Hiking Boots,Sports,Outdoor,86.6
+PROD1485,RUNning  ShOEs,Clothing,Footwear,86.35
+PROD1486,Sneakers Advanced,Clothing,Footwear,91.62
+PROD1487,Ethernet Cable,Electronics,Networking,223.23
+PROD1488,Bed Sheet Set,Home,Bedding,64.27
+PROD1489,Science Fiction Book Plus,Books,Fiction,10.14
+PROD1490,Fantasy  Novel,Books,Fiction,20.23
+PROD1491,Yoga Mat Deluxe,Sports,Equipment,139.3
+PROD1492,Bed Frame,Home,Furniture,383.2
+PROD1493,CamPIng TeNt,Sports,Outdoor,243.02
+PROD1494,sCiENCe  fIctIOn  boOk  bASiC,Books,Fiction,22.96
+PROD1495,Dress Shoes,Clothing,Footwear,98.63
+PROD1496,Water Bottle Standard,Sports,Outdoor,197.74
+PROD1497,Food  Processor  Advanced,Home,Kitchen,244.98
+PROD1498,sLEEping bAg,Sports,Outdoor,198.92
+PROD1499,Sports Jersey Standard,Sports,Apparel,47.48
+PROD1500,Towel Set,Home,Bathroom,41.03
